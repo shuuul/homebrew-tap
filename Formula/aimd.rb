@@ -13,8 +13,8 @@ class Aimd < Formula
   end
 
   bottle do
-    root_url "https://github.com/shuuul/homebrew-tap/releases/download/aimd-1.5.2"
-    sha256 cellar: :any, arm64_golden_gate: "5ea925bf1c8557473654c440b8f32aef33aeb6649955df359855750109b514e2"
+    root_url "https://github.com/shuuul/homebrew-tap/releases/download/aimd-1.6.0"
+    sha256 cellar: :any, arm64_golden_gate: "e7be5d5f48031954ff7e0f2dadb1f814003c3c86310575c018008a7cc74cb831"
   end
 
   # The engine is MLX-only: Metal on macOS arm64 (homebrew-core mlx), CUDA on
