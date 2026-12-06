@@ -2,8 +2,8 @@ class Aimd < Formula
   desc "Turn URLs, audio/video, and documents into Markdown context for LLMs"
   homepage "https://github.com/shuuul/aimd"
   # Bumped by shuuul/aimd's release workflow (url + sha256 in one PR).
-  url "https://github.com/shuuul/aimd/archive/refs/tags/v1.5.2.tar.gz"
-  sha256 "262a6691f3ff3e368c4efbf1ab859b8018a8a35753ac56755f42fcf8c8529be9"
+  url "https://github.com/shuuul/aimd/archive/refs/tags/v1.6.0.tar.gz"
+  sha256 "9c9b034872a4291e27550593c534125ef12f5316627d4bd5d5625f225326574f"
   license "Apache-2.0"
   head "https://github.com/shuuul/aimd.git", branch: "main"
 
